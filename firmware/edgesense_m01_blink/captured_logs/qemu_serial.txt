@@ -1,0 +1,5 @@
+INFO - EdgeSense booted
+INFO - heartbeat: LED off
+INFO - heartbeat: LED off
+INFO - heartbeat: LED off
+INFO - heartbeat: LED off

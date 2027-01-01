@@ -1,0 +1,11 @@
+[package]
+name = "edgesense-m08-tinyml"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+esp-hal = { version = "1.3", features = ["esp32c3", "unstable"] }
+esp-bootloader-esp-idf = { version = "0.7", features = ["esp32c3"] }
+esp-backtrace = { version = "0.21", features = ["esp32c3", "panic-handler", "log-04"] }
+esp-log = { version = "0.1", features = ["esp32c3", "log-04"] }
+log = "0.4"

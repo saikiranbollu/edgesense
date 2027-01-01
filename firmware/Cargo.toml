@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+members = [
+    "edgesense_m01_blink",
+    "edgesense_m02_hal",
+    "edgesense_m03_sensors",
+    "edgesense_m04_interrupts",
+    "edgesense_m05_embassy",
+    "edgesense_m06_oled_dma",
+    "edgesense_m07_dsp",
+    "edgesense_m08_tinyml",
+    "edgesense_m09_wifi_ship",
+]
+
+[profile.dev]
+opt-level = "s"
+
+[profile.dev.package.esp-radio]
+opt-level = 3
+
+[profile.release]
+codegen-units = 1
+debug = 2
+debug-assertions = false
+incremental = false
+lto = "fat"
+opt-level = "s"
+overflow-checks = false

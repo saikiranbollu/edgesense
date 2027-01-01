@@ -1,0 +1,12 @@
+error[E0382]: use of moved value: `peripherals.GPIO10`
+  --> src/bin/main.rs:20:34
+   |
+19 |     let mut led = Output::new(peripherals.GPIO10, Level::Low, OutputConfig::default());
+   |                               ------------------ value moved here
+20 |     let mut buzzer = Output::new(peripherals.GPIO10, Level::Low, OutputConfig::default());
+   |                                  ^^^^^^^^^^^^^^^^^^ value used here after move
+   |
+   = note: move occurs because `peripherals.GPIO10` has type `GPIO10<'_>`, which does not implement the `Copy` trait
+
+For more information about this error, try `rustc --explain E0382`.
+error: could not compile `edgesense` (bin "edgesense") due to 1 previous error

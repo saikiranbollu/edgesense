@@ -1,0 +1,5 @@
+[package]
+name = "edgesense_00b"
+version = "0.1.0"
+edition = "2024"
+description = "EdgeSense Module 00B: Desktop Rust Foundations — Structs, Enums & Exhaustive match"

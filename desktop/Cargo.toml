@@ -1,0 +1,8 @@
+[workspace]
+resolver = "2"
+members = [
+    "edgesense_00a",
+    "edgesense_00b",
+    "edgesense_00c",
+    "edgesense_host_tests",
+]

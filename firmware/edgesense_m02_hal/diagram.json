@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "author": "EdgeSense — Module 02",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-c3-devkitm-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": 120, "left": 140, "attrs": { "value": "330" } },
+    { "type": "wokwi-led", "id": "led1", "top": 68, "left": 236, "attrs": { "color": "red" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -40, "left": 220, "attrs": { "volume": "0.1" } },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": 190, "left": 170, "attrs": { "color": "green" } }
+  ],
+  "connections": [
+    ["esp:TX", "$serialMonitor:RX", "", []],
+    ["esp:RX", "$serialMonitor:TX", "", []],
+    ["esp:10", "r1:1", "#0D9488", ["h24", "v0"]],
+    ["r1:2", "led1:A", "#C85A32", ["h20", "v0"]],
+    ["led1:C", "esp:GND.5", "black", ["v48", "h-120"]],
+    ["esp:5", "bz1:2", "#2E6F5E", ["h40"]],
+    ["bz1:1", "esp:GND.5", "black", ["v20"]],
+    ["esp:9", "btn1:1.l", "#0D9488", ["h20"]],
+    ["btn1:2.l", "esp:GND.5", "black", ["v20"]]
+  ],
+  "dependencies": {}
+}

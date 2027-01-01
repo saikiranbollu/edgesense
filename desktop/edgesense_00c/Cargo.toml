@@ -1,0 +1,5 @@
+[package]
+name = "edgesense_00c"
+version = "0.1.0"
+edition = "2024"
+description = "EdgeSense Module 00C: Desktop Rust Foundations — Option, Result, ?, Traits & Generics"

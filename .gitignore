@@ -1,0 +1,55 @@
+# EdgeSense course code.
+#
+# This folder also holds voice recordings, narration, renders and scripts, so
+# everything at the top level is ignored by default and only the course code is
+# let back in. To publish something new from the top level, add a "!/name" line.
+
+/*
+
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/README.md
+!/LICENSE*
+!/verify_all.sh
+!/desktop/
+!/firmware/
+!/.vscode/
+/.vscode/*
+!/.vscode/tasks.json
+
+# ---- Inside the folders above ----
+
+# Rust build output. Cargo.lock is tracked on purpose, for repeatable builds.
+target/
+**/*.rs.bk
+*.pdb
+*.rmeta
+*.rlib
+
+# Firmware images and flashing leftovers
+*.elf
+*.bin
+*.hex
+*.map
+*.uf2
+
+# Wi-Fi credentials, keys and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Profiling
+*.profraw
+*.profdata
+flamegraph.svg
+perf.data*
+
+# macOS and editors
+.DS_Store
+._*
+.idea/
+*.swp
+*~

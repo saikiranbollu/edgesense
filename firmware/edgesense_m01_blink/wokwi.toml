@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+elf = "../target/riscv32imc-unknown-none-elf/release/edgesense-m01-blink"
+firmware = "../target/riscv32imc-unknown-none-elf/release/edgesense-m01-blink"

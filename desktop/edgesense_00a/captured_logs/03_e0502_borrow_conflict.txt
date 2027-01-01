@@ -1,0 +1,13 @@
+error[E0502]: cannot borrow `samples` as mutable because it is also borrowed as immutable
+ --> compile_errors/03_e0502_mutable_borrow_conflict.rs:7:5
+  |
+6 |     let first_reading = &samples[0];
+  |                          ------- immutable borrow occurs here
+7 |     samples.push(640);
+  |     ^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+8 |     println!("First reading: {first_reading}");
+  |                               ------------- immutable borrow later used here
+
+error: aborting due to 1 previous error
+
+For more information about this error, try `rustc --explain E0502`.

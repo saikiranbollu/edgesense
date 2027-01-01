@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+elf = "../target/riscv32imc-unknown-none-elf/release/edgesense-m02-hal"
+firmware = "../target/riscv32imc-unknown-none-elf/release/edgesense-m02-hal"

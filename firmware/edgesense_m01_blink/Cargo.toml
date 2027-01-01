@@ -1,0 +1,12 @@
+[package]
+name = "edgesense-m01-blink"
+version = "0.1.0"
+edition = "2024"
+description = "EdgeSense Module 01: Bare-metal no_std blink on ESP32-C3 (GPIO 10) using esp-hal 1.3+ and Wokwi"
+
+[dependencies]
+esp-hal = { version = "1.3", features = ["esp32c3", "unstable"] }
+esp-bootloader-esp-idf = { version = "0.7", features = ["esp32c3"] }
+esp-backtrace = { version = "0.21", features = ["esp32c3", "panic-handler", "log-04"] }
+esp-log = { version = "0.1", features = ["esp32c3", "log-04"] }
+log = "0.4"
