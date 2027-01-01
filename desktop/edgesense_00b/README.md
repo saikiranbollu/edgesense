@@ -10,6 +10,14 @@ cargo test
 cargo run
 ```
 
+## The Same Bug in C
+
+Compiles without warnings and reports a healthy motor while the sensor cable is unplugged:
+
+```bash
+cc -Wall -Wextra c_comparison/missing_case.c -o /tmp/motor && /tmp/motor
+```
+
 ## Capture Real `E0004` Compiler Error for `MockTerminal`
 
 ```bash
