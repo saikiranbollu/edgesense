@@ -94,6 +94,8 @@ impl VibrationSensor for FaultySensor {
 }
 
 /// Generic monitor step: works with ANY type implementing `VibrationSensor`.
+/// Returns `Ok(true)` when the reading reaches the limit, and passes a sensor error on with `?`.
+/// The compiler builds one version per sensor type, so the call costs nothing extra at run time.
 fn run_monitor_step<S: VibrationSensor>(sensor: &mut S, limit: i16) -> Result<bool, SensorError> {
     let reading = sensor.read_sample()?;
     Ok(reading.peak() >= limit)

@@ -1,12 +1,12 @@
-/* The same motor states in the older C style, with one forgotten case.
- * Build: cc -Wall -Wextra c_comparison/missing_case.c -o motor && ./motor */
+/* The motor states in the older C style.
+ * One case is forgotten, and nobody is told. */
 #include <stdio.h>
 
 #define STATE_IDLE                0
 #define STATE_NORMAL              1
 #define STATE_WARNING             2
 #define STATE_CRITICAL            3
-#define STATE_SENSOR_DISCONNECTED 4 /* added six months later */
+#define STATE_SENSOR_DISCONNECTED 4 /* added later */
 
 static const char *describe(int state)
 {
@@ -26,6 +26,7 @@ int main(void)
     int peak  = 0;
     int axis  = -1;
 
-    printf("cable unplugged -> %s (peak=%d, axis=%d)\n", describe(state), peak, axis);
+    printf("cable unplugged -> %s (peak=%d, axis=%d)\n",
+           describe(state), peak, axis);
     return 0;
 }

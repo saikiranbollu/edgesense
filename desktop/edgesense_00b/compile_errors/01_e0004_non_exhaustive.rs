@@ -1,5 +1,5 @@
-//! Section 03 intentional error demo: `error[E0004]: non-exhaustive patterns`
-//! Run with: `rustc --crate-type bin compile_errors/01_e0004_non_exhaustive.rs --emit=metadata`
+//! One case is missing, so this stops with error[E0004].
+//! Try: rustc compile_errors/01_e0004_non_exhaustive.rs
 
 enum AlertState {
     Idle,
