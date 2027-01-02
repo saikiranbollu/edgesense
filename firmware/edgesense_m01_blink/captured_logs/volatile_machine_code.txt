@@ -1,0 +1,10 @@
+pulse_plain:
+	sw	zero, 0(a0)
+	ret
+
+pulse_volatile:
+	li	a1, 1024
+	sw	a1, 0(a0)
+	sw	zero, 0(a0)
+	ret
+

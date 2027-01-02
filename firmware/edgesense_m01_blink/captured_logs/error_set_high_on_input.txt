@@ -1,8 +1,9 @@
+    Checking edgesense-m01-blink v0.1.0 (firmware/edgesense_m01_blink)
 error[E0599]: no method named `set_high` found for struct `Input<'d>` in the current scope
-  --> src/bin/main.rs:24:13
+  --> edgesense_m01_blink/src/main.rs:29:12
    |
-24 |         led.set_high();
-   |             ^^^^^^^^ method not found in `Input<'_>`
+29 |     button.set_high();
+   |            ^^^^^^^^ method not found in `Input<'_>`
 
 For more information about this error, try `rustc --explain E0599`.
-error: could not compile `edgesense` (bin "edgesense") due to 1 previous error
+error: could not compile `edgesense-m01-blink` (bin "edgesense-m01-blink") due to 1 previous error
